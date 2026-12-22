@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Системное программирование (ОС Windows) — Подготовка к экзамену</title>
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Перейти к содержимому</a>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-left">
+      <button type="button" id="sidebarToggle" class="icon-btn sidebar-toggle" aria-label="Открыть список вопросов" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+      <button type="button" id="brandBtn" class="brand" aria-label="На главную — Обзор">
+        <span class="brand-badge" aria-hidden="true">NT</span>
+        <span class="brand-text">
+          <span class="brand-title">Системное программирование</span>
+          <span class="brand-sub">ОС Windows · Устный экзамен</span>
+        </span>
+      </button>
+    </div>
+
+    <nav class="topnav" aria-label="Основная навигация">
+      <button type="button" class="nav-btn active" data-view="overview">Обзор</button>
+      <button type="button" class="nav-btn" data-view="exam">Экзамен</button>
+      <button type="button" class="nav-btn" data-view="cards">Карточки</button>
+      <button type="button" class="nav-btn" data-view="cheats">Шпаргалка</button>
+      <button type="button" class="nav-btn" data-view="errors">
+        Ошибки <span id="errorsBadge" class="badge badge-danger hidden">0</span>
+      </button>
+      <button type="button" class="nav-btn" data-view="confusions">Не перепутай</button>
+    </nav>
+
+    <div class="topbar-right">
+      <button type="button" id="themeToggle" class="icon-btn theme-btn" aria-label="Переключить тему" title="Светлая / тёмная тема">
+        <span id="themeIcon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="sidebarBackdrop" class="sidebar-backdrop hidden" aria-hidden="true"></div>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Список вопросов">
+      <div class="sidebar-head">
+        <div class="search-wrap">
+          <input type="search" id="sidebarSearch" class="input" placeholder="Поиск по номеру, названию, теории…" autocomplete="off" aria-label="Поиск вопросов">
+        </div>
+
+        <div class="segmented" role="group" aria-label="Раздел вопросов">
+          <button type="button" class="seg-btn active" data-scope="all">Все <span id="cntAll">(68)</span></button>
+          <button type="button" class="seg-btn" data-scope="main">Главные <span id="cntMain">(10)</span></button>
+          <button type="button" class="seg-btn" data-scope="exam">1–58 <span id="cntExam">(58)</span></button>
+        </div>
+
+        <div class="sidebar-controls">
+          <div class="mini-seg" role="group" aria-label="Сортировка">
+            <button type="button" class="mini-btn active" data-sort="num">1–N</button>
+            <button type="button" class="mini-btn" data-sort="topic">По темам</button>
+          </div>
+          <div class="mini-seg" role="group" aria-label="Фильтр освоения">
+            <button type="button" class="mini-btn active" data-filter="all">Все</button>
+            <button type="button" class="mini-btn" data-filter="done">Готовые</button>
+          </div>
+        </div>
+
+        <div class="sidebar-meta">
+          <span id="sidebarStats">Показано: 0</span>
+          <button type="button" id="sidebarClose" class="link-btn mobile-only">Закрыть ✕</button>
+        </div>
+      </div>
+
+      <div id="questionList" class="question-list" role="list"></div>
+    </aside>
+
+    <main id="mainContent" class="main" tabindex="-1">
+      <div id="viewRoot" class="view-root">
+        <div class="card">
+          <p>Загрузка материалов курса…</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="diagrams.js?v=1"></script>
+  <script src="data-main.js?v=1"></script>
+  <script src="data-1.js?v=1"></script>
+  <script src="data-2.js?v=1"></script>
+  <script src="data-3.js?v=1"></script>
+  <script src="data-4.js?v=1"></script>
+  <script src="data-5.js?v=1"></script>
+  <script src="data-6.js?v=1"></script>
+  <script src="cheats.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
